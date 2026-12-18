@@ -80,7 +80,7 @@ cfg_if! {
         // pub(crate) use hermit_abi::*;
     } else if #[cfg(target_os = "horizon")] {
         mod horizon;
-        // pub(crate) use horizon::*;
+        pub use horizon::*;
     } else if #[cfg(target_os = "hurd")] {
         mod hurd;
         // pub(crate) use hurd::*;
